@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <style>
+</style>
+    <title>Balintedoc's Personal Website :D</title>
+    <nav class="navbar">
+    <a href="index.html" class="nav-link">Main</a>
+    <a href="gallery.html" class="nav-link">Gallery</a>
+</nav>
+</head>
+<body>
+
+<style>
+.navbar {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    padding: 15px;
+    background-color: #DCEAF2;
+}
+
+.nav-link {
+    color: #789DB5;
+    text-decoration: none;
+    font-size: 18px;
+    padding: 10px 20px;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+.nav-link:hover {
+    background-color: #EAF3F8;
+}
+
+a {
+    color: #789DB5;
+}
+
+</style>
+
+    
+    <div class="card">
+    <h1>Welcome to THE chillest website ever made!</h1>
+    <p>This is one of my first websites made with HTML and I'm excited to make more!</p>
+    <p>Made by Balintedoc and Last Updated: 28/11/26</p>
+    </div>
+
+    <div class="card">
+            <h2>Now, What do I like and Who am I?</h2>
+    <ul>
+        <li>
+            My Fav Colour is Blue and green
+            <span style="display: inline-block; width: 15px; height: 15px; background-color: blue; border-radius: 50%;"></span>
+            <span style="display: inline-block; width: 15px; height: 15px; background-color: green; border-radius: 50%;"></span>
+        </li>
+        <li>I am a young developer and interested in programming and computers!</li>
+        <li>I don't give a $hit if you hate me because im trying my best.</li>
+    </ul>
+    <h2>My hobbies:</h2>
+    <ul>
+        <li>
+            I play a lot of video games like Red Dead Redemption 2, GTA, and more relaxing games like Euro Truck Simulator 2.</li>
+        <li>My Favourite Sports are: Football and Table Tennis</li>
+        <li>My Favourite Subject: Computing</li>
+        <li>Coding Languages I know/Am Learning: HTML|of course|, Python , And a bit of C++</li>
+        <li>I love the Angry Birds Franchise and the plushies too!</li>
+    </ul>
+    </div>
+
+
+    <div class="card">
+    <h2>My GitHub:</h2>
+    <p><a href="https://github.com/balintedoc" target="_blank">Visit my GitHub profile</a></p>
+
+    <h2>Thank you for listening and checking out my website! If you want to get in contact with me, I'm happy to make new friends!
+    Or check out the other Tab :O!</h2>
+    </div>
+
+    <div class="clock-box">
+    <h2 id="clock">00:00:00</h2>
+    <p id="date"></p>
+</div>
+
+<style>
+.clock-box {
+    text-align: center;
+    padding: 25px;
+    margin: 30px auto;
+    max-width: 300px;
+    background: rgba(255,255,255,0.08);
+    backdrop-filter: blur(12px);
+    border: 1px solid rgba(255,255,255,0.15);
+    border-radius: 20px;
+    color: white;
+    box-shadow: 0 8px 30px rgba(0,0,0,0.2);
+}
+
+#clock {
+    color: #789DB5;
+}
+
+#date {
+    opacity: 0.7;
+}
+
+body {
+    background-color: #DCEAF2;
+    color: #789DB5;
+    font-family: "Courier New", monospace;
+    margin: 0;
+}
+
+.card {
+    background-color: #EAF3F8;
+    border: 1px solid #B6D0E1;
+    border-radius: 8px;
+    padding: 20px;
+    margin: 15px;
+    color: #789DB5;
+    transition: 0.3s;
+}
+
+.card:hover {
+    border-color: #569cd6;
+    transform: translateY(-3px);
+}
+
+
+</style>
+
+<script>
+function updateClock() {
+    const now = new Date();
+
+    document.getElementById("clock").textContent =
+        now.toLocaleTimeString();
+
+    document.getElementById("date").textContent =
+        now.toLocaleDateString(undefined, {
+            weekday: "long",
+            day: "numeric",
+            month: "long",
+            year: "numeric"
+        });
+}
+
+updateClock();
+setInterval(updateClock, 1000);
+
+const glow = document.getElementById("cursor-glow");
+
+document.addEventListener("mousemove", (e) => {
+    glow.style.left = e.clientX + "px";
+    glow.style.top = e.clientY + "px";
+
+    const elements = document.querySelectorAll(
+        "h1, h2, h3, p, span, a, button, li"
+    );
+
+    let nearText = false;
+
+    elements.forEach(el => {
+        const rect = el.getBoundingClientRect();
+
+        const distanceX = Math.max(
+            rect.left - e.clientX,
+            0,
+            e.clientX - rect.right
+        );
+
+        const distanceY = Math.max(
+            rect.top - e.clientY,
+            0,
+            e.clientY - rect.bottom
+        );
+
+        if (Math.sqrt(distanceX ** 2 + distanceY ** 2) < 60) {
+            nearText = true;
+        }
+    });
+
+    glow.style.opacity = nearText ? "1" : "0";
+});
+
+</script>
+
+<a href="https://www.minecraft.net/" target="_blank">
+  <img src="minecraft-logo.jpg" alt="Minecraft" width="180">
+<a href="https://www.python.org/" target="_blank">
+  <img src="python-logo.webp" alt="Python" width="180">
+<a href="https://github.com/" target="_blank">
+  <img src="github-logo.png" alt="Github" width="180">
+</a>
+
+</body>
+</html>
