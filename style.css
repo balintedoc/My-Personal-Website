@@ -1,0 +1,50 @@
+.image-row {
+  display: flex;           
+  justify-content: center; 
+  align-items: center;     
+  gap: 20px;               
+  min-height: 100vh;       
+}
+
+.image-row img {
+  width: 200px;            
+  height: auto;            
+  border-radius: 8px;  
+  object-fit: cover;      
+}
+
+body {
+  background-color: black;
+  color: #789DB5;
+  font-family: 'IBM Plex Mono', monospace;
+  margin: 0;
+}
+
+.image-row {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start; 
+  gap: 20px;
+  min-height: 100vh;
+  padding-top: 100px;       
+}
+
+.image-card {
+  margin: 0;               
+  width: 200px;            
+  text-align: center;      
+}
+
+.image-card img {
+  width: 200px;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.image-card figcaption {
+  margin-top: 10px;        
+  font-size: 14px;
+  color: #5385a6;         
+  line-height: 1.4;
+}
